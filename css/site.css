@@ -124,12 +124,14 @@ body.site-page {
 }
 .site-header nav {
   display: flex;
-  gap: 28px;
+  flex-wrap: wrap;
+  gap: 12px 28px;
 }
 .site-header nav a {
   color: var(--site-muted);
   padding-block: 6px;
   text-decoration: none;
+  white-space: nowrap;
 }
 .site-header nav a:hover {
   color: var(--site-ink);
@@ -763,7 +765,7 @@ body.site-page {
     padding-block: 23px 19px;
   }
   .site-header nav {
-    gap: 30px;
+    gap: 8px 24px;
   }
   .site-header nav a {
     padding-block: 5px;
@@ -879,6 +881,12 @@ body.site-page {
   }
   .reading-content .bylines {
     gap: 15px 25px;
+  }
+}
+@media (max-width: 480px) {
+  .site-header nav {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
   }
 }
 @media (max-width: 380px) {

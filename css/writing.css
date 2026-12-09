@@ -1,0 +1,96 @@
+.writing-index {
+  max-width: calc(680px + 2 * var(--site-gutter));
+}
+
+.writing-index .page-heading {
+  margin-bottom: 0;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--site-line);
+}
+
+.writing-index .page-heading h1 {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -0.025em;
+}
+
+.writing-index .page-heading .deck {
+  margin: 16px 0 0;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.writing-index .archive-row {
+  display: block;
+  padding-block: 30px;
+}
+
+.writing-index .archive-row h2 {
+  margin-bottom: 10px;
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: -0.015em;
+}
+
+.writing-index .archive-row h2 a {
+  color: var(--site-link);
+}
+
+.writing-index .archive-row h2 a:hover {
+  text-decoration: underline;
+}
+
+.writing-index .archive-date {
+  margin: 0;
+}
+
+.writing-index .archive-date + p {
+  margin-top: 12px;
+}
+
+.personal-essay {
+  width: calc(100% - 2 * var(--site-gutter));
+  max-width: 680px;
+  margin: 48px auto 0;
+}
+
+.personal-essay .front-matter {
+  margin-bottom: 28px;
+}
+
+.personal-essay .essay-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  color: var(--site-muted);
+  font-size: 13px;
+  margin: 0;
+}
+
+.personal-essay .essay-takeaway {
+  padding: 16px 20px;
+  margin-block: 28px;
+  border-left: 3px solid var(--site-gold);
+  background: var(--site-soft);
+}
+
+.personal-essay .article li {
+  margin-bottom: 12px;
+  padding-left: 4px;
+}
+
+@media (max-width: 680px) {
+  .personal-essay {
+    margin-top: 36px;
+  }
+}
+
+@media print {
+  .personal-essay {
+    width: 100%;
+    margin-top: 0;
+  }
+}

@@ -14,7 +14,7 @@ class Page(HTMLParser):
     def __init__(self, path):
         super().__init__()
         self.path, self.ids, self.refs, self.nav_links = path, set(), [], 0
-        self.brands, self.stylesheets = [], []
+        self.brands, self.stylesheets, self.navigation = [], [], []
         self.nav_depth = 0
         self.feed(path.read_text())
     def handle_starttag(self, tag, attrs):
@@ -24,7 +24,9 @@ class Page(HTMLParser):
             self.ids.add(a['id'])
         if tag == 'nav' and a.get('aria-label') == 'Main navigation': self.nav_depth = 1
         elif self.nav_depth and tag == 'nav': self.nav_depth += 1
-        if self.nav_depth and tag == 'a': self.nav_links += 1
+        if self.nav_depth and tag == 'a':
+            self.nav_links += 1
+            self.navigation.append(a.get('href', ''))
         if tag == 'a' and 'site-brand' in a.get('class', '').split(): self.brands.append(a.get('href', ''))
         if tag == 'link' and 'stylesheet' in a.get('rel', '').split(): self.stylesheets.append(a.get('href', ''))
         for attribute in ('href','src'):
@@ -44,7 +46,10 @@ def local_target(path, reference):
     return target / 'index.html' if target.is_dir() else target
 
 for path,page in parsed.items():
-    if page.nav_links != 3: errors.append(f'{path.relative_to(root)}: expected three primary navigation links, found {page.nav_links}')
+    if page.nav_links != 4: errors.append(f'{path.relative_to(root)}: expected four primary navigation links, found {page.nav_links}')
+    expected_navigation = [root / folder / 'index.html' for folder in ('lab/research', 'blog', 'personal', 'lab/about')]
+    if [local_target(path, href) for href in page.navigation] != expected_navigation:
+        errors.append(f'{path.relative_to(root)}: expected Research, Research writing, Personal writing, and About destinations')
     if [local_target(path, href) for href in page.brands] != [root / 'index.html']:
         errors.append(f'{path.relative_to(root)}: the header must link to the main homepage')
     stylesheets = [local_target(path, href) for href in page.stylesheets]

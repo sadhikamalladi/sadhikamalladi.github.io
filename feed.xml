@@ -1,5 +1,268 @@
 <?xml version='1.0' encoding='utf-8'?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>Malladi Lab — Writing</title><id>https://sadhikamalladi.github.io/feed.xml</id><link href="https://sadhikamalladi.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://sadhikamalladi.github.io/blog/" rel="alternate" /><updated>2026-10-07T18:14:59.258963+00:00</updated><entry><title>The Hidden Infinity in Preference Learning</title><id>https://sadhikamalladi.github.io/blog/2024/07/09/dpo-infinity/</id><link href="https://sadhikamalladi.github.io/blog/2024/07/09/dpo-infinity/" rel="alternate" type="text/html" /><published>2024-07-09T00:00:00-07:00</published><updated>2024-07-09T00:00:00-07:00</updated><author><name>Sadhika Malladi</name></author><summary>An illustration of how length normalization aids learning from model-annotated data</summary><content type="html">
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Malladi Lab — Writing</title><id>https://sadhikamalladi.github.io/feed.xml</id><link href="https://sadhikamalladi.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://sadhikamalladi.github.io/blog/" rel="alternate" /><updated>2026-12-09T00:00:00-08:00</updated><entry><title>Reflecting on my first quarter as a faculty</title><id>https://sadhikamalladi.github.io/blog/2026/12/09/first-quarter/</id><link href="https://sadhikamalladi.github.io/blog/2026/12/09/first-quarter/" rel="alternate" type="text/html" /><published>2026-12-09T00:00:00-08:00</published><updated>2026-12-09T00:00:00-08:00</updated><author><name>Sadhika Malladi</name></author><category term="personal" label="Personal writing" /><summary>Teaching, finding a community, and settling into faculty life at UC San Diego.</summary><content type="html">          &lt;p&gt;
+            There are a ton of blog posts and guides on how to get a faculty
+            job, but there are very few resources explaining what it's like to
+            do the job, especially in modern times. I am writing this post
+            partially as a personal reflection for me to look back on and
+            partially as an informative piece to others who are considering if
+            they want to go down the academic route or not.
+          &lt;/p&gt;
+
+          &lt;p class="essay-takeaway"&gt;
+            &lt;strong&gt;TL;DR&lt;/strong&gt;: This is one of the best jobs in the world,
+            if you can get it.
+          &lt;/p&gt;
+
+          &lt;p&gt;
+            &lt;strong&gt;Just to get ahead of this inevitable question: Why did I
+            take a faculty job instead of going to industry?&lt;/strong&gt; AI is
+            making AI better anyways, but it's making other important things,
+            like education, worse. I like the impact I have as a faculty. I have
+            long-term impact via research, weighing in on the department's
+            policies, etc and short-term impact via teaching undergraduates and
+            working with students. I like my freedom to say what I want and do
+            what I want. My schedule and work-life balance are way better than
+            those of my friends in industry. I never had a doubt about whether
+            or not I could do cool AI research in academia. When I applied to
+            faculty jobs, I had financial concerns about not going to a frontier
+            lab, and now I do not have those concerns (for various other reasons
+            I won't get into).
+          &lt;/p&gt;
+
+          &lt;p&gt;
+            Before I started this job:
+          &lt;/p&gt;
+
+          &lt;ul&gt;
+            &lt;li&gt;Basically never checked my email or used a calendar&lt;/li&gt;
+            &lt;li&gt;
+              Worked 2-3 hours/day and then went home to play with my dog (no
+              weekends obviously)
+            &lt;/li&gt;
+            &lt;li&gt;
+              Rarely had meetings or any kind of administrative commitments
+            &lt;/li&gt;
+          &lt;/ul&gt;
+
+          &lt;p&gt;
+            So you can understand why I was nervous to start a "real job," where
+            I presumably could not stick to my usual schedule of finishing my
+            work before lunch.
+          &lt;/p&gt;
+
+          &lt;p&gt;
+            Now:
+          &lt;/p&gt;
+
+          &lt;ul&gt;
+            &lt;li&gt;
+              Check my email once a week roughly, tried to use a calendar and
+              failed
+            &lt;/li&gt;
+            &lt;li&gt;
+              Work 3-8 hours/day, still no weekends except for one last minute
+              grant deadline
+            &lt;/li&gt;
+            &lt;li&gt;Play with my dog a lot (don't worry!)&lt;/li&gt;
+            &lt;li&gt;
+              A few meetings and tons of seemingly random administrative tasks
+            &lt;/li&gt;
+          &lt;/ul&gt;
+
+          &lt;h2 id="transitioning-in"&gt;Transitioning in&lt;/h2&gt;
+
+          &lt;p&gt;
+            I came into this job from my postdoc which was a pretty
+            academic-style postdoc, except that I did it remotely for personal
+            reasons. The postdoc had its ups and downs, primarily because my
+            health was totally ruined by the academic job market (separate post
+            on that), and working remotely is hard for me. I love my manager and
+            collaborators, and I was glad I had the space to breathe between the
+            job market and the faculty job. We wrote a few cool papers!
+          &lt;/p&gt;
+
+          &lt;p&gt;
+            I moved down to San Diego during the summer, thinking I could settle
+            in and make friends while wrapping up my postdoc. In hindsight, it
+            was the right idea but my execution was poor. I picked out an office
+            and discovered that nobody comes to campus in the summer, which sent
+            me into an existential tailspin, especially since I was craving
+            in-person discussions after my remote postdoc. Fortunately, one of
+            my colleagues told me that he had the same feeling when he started
+            his faculty job. You will basically go from every communication
+            being monitored and judged (on the job market) to pretty little
+            external interest in what you are doing with your time.
+          &lt;/p&gt;
+
+          &lt;p&gt;
+            During this period, I fielded and considered a number of so-called
+            20% opportunities to work for a company for 1 day out of the week.
+            Most of these started as full-time recruitment that I shifted
+            (sometimes unsuccessfully) towards a 20% agreement instead. I had no
+            financial incentive to do these 20% jobs, but I was motivated by:
+            (1) some form of insecurity as to whether or not I could do this job
+            that everyone says is extremely busy and hard, and (2) curiosity.
+            Ultimately, I took none of these opportunities and I am glad that I
+            didn't. I was really excited about some teams, and I hope to revisit
+            these opportunities, but it would have been way too overwhelming to
+            do this on top of starting the faculty job. These opportunities will
+            always exist in one form or another, and don't let people convince
+            you otherwise.
+          &lt;/p&gt;
+
+          &lt;p&gt;
+            I also came into the job with zero PhD students. I tried to hire
+            last year and nobody came. Such is life.
+          &lt;/p&gt;
+
+          &lt;h2 id="the-quarter"&gt;The quarter&lt;/h2&gt;
+
+          &lt;p&gt;
+            Once the quarter started, things picked up quickly. I redesigned and
+            taught Introduction to Deep Learning, which had about 75 students at
+            the start of the quarter. Teaching is really, really fun. Everyone I
+            knew advised me not to do too much teaching, and some were dismayed
+            that I had a large-ish undergraduate class at the start of my first
+            quarter. Honestly, I was a bit dismayed too but mostly because I
+            hate using portals and administrative systems, and I was really
+            thrust into the deep end (trust me, you will be too). People felt
+            really bad for me that I had a big class, and that made me feel bad
+            for myself. But then I woke up one day and realized that I really
+            liked designing and teaching the class, so I should not feel bad for
+            myself. At a practical level, redesigning + teaching a course is
+            easiest when you first start, since you have very few other
+            commitments. It's a great way to feel grounded and meet a lot of the
+            staff members in the department too! I am writing a separate blog
+            post about how I designed the course and my reflections on teaching
+            it.
+          &lt;/p&gt;
+
+          &lt;p&gt;
+            It was fun to meet students and learn about their research. I kept
+            the total number of projects I was working on pretty low so that I
+            could learn the ropes of the job and generally adjust to living in a
+            new city. Moving to a new city is scary and you should dedicate time
+            towards learning the fun stuff to do there and trying to meet
+            people!
+          &lt;/p&gt;
+
+          &lt;h2 id="being-a-member-of-the-department"&gt;
+            Being a member of the department
+          &lt;/h2&gt;
+
+          &lt;p&gt;
+            People told me to just focus on my research and not engage much with
+            the department broadly as a junior faculty. I disagree with this
+            advice. It's fun to get to know people, see the various
+            personalities around you, hear about what issues plague universities
+            right now, and feel like an actual member of the community! Don't
+            isolate yourself! UCSD CSE has an notoriously friendly culture, and
+            once I put in a tiny amount of effort to say hi to people, I
+            realized that I could email anyone with any kind of question and
+            they would help me out. Not just superficially, but like, &lt;strong&gt;a
+            lot&lt;/strong&gt;. Tons of staff and faculty went out of their way to
+            save me from my own incompetence.
+          &lt;/p&gt;
+
+          &lt;p&gt;
+            Along those lines, people told me university departments are a
+            political minefield and that I should lay low. This is pretty far
+            from my experience. AI is a hot-button topic and everyone is worried
+            about how it will affect their subfield, education in general, and,
+            I guess, all of society. That made me nervous to speak up about
+            anything. People certainly hold strong opinions and disagree a lot,
+            but they also hold their peers in very high regard. This, to my
+            surprise, included me too! A brand new faculty! I didn't know
+            anything about anything, but when I did speak up, I could sense that
+            people really wanted to hear my thoughts and engage with them. Maybe
+            I am painting an idealistic view of academia, but so far this is my
+            experience.
+          &lt;/p&gt;
+
+          &lt;p&gt;
+            There were a few situations where I did feel uncomfortable because
+            the general attitude towards hiring AI faculty right now is
+            something like "We need/want to hire them but will they actually
+            come or will they defer forever?" (Disclaimer: this is my
+            caricature, and not an official UCSD stance) A lot of people feel
+            strongly about this topic, and I came to understand a lot more
+            clearly why people are so concerned about this. But I did feel that
+            a lot of the time this colored my interactions with other members of
+            the department, who joked (?) that I might leave or that I don't
+            care as much about this job. You can imagine how this is stressful
+            for someone who is just starting a new job and trying to make a good
+            impression.
+          &lt;/p&gt;
+
+          &lt;p&gt;
+            Another thing people told me about the faculty job is that it's
+            really hard when you start and you will be stressed and overwhelmed.
+            This was honestly just not my experience. I don't know if it's
+            because of the advent of AI tools to do a lot of things or because I
+            basically never checked my email, but I thought the ramp up in work
+            was not that bad. A lot of other faculty who complain about the job
+            have confounders, like FOMO, newborns, etc. I didn't have any such
+            factors. It's true that you cannot meet someone for an hour within
+            15 minutes, and that's probably why I'm working more hours than I
+            did in graduate school.
+          &lt;/p&gt;
+
+          &lt;p&gt;
+            The best parts of this job are:
+          &lt;/p&gt;
+
+          &lt;ol&gt;
+            &lt;li&gt;
+              People really care about your opinion. Everybody cares and that
+              feels great! People accordingly challenge you to think about your
+              positions more deeply.
+            &lt;/li&gt;
+            &lt;li&gt;
+              If you want to learn something, you can just ask a leading expert
+              of that area, and they will teach you. I learned a lot about
+              security this year from Deepak Kumar. We even won a grant
+              together!
+            &lt;/li&gt;
+            &lt;li&gt;
+              The whole quest for tenure is something that people just ignore.
+              Nobody cares. I mean at some point someone will tell you if you're
+              not on track, but it's usually pretty easy to get back on track if
+              you want to.
+            &lt;/li&gt;
+            &lt;li&gt;
+              Students are passionate and excited. That makes you passionate and
+              excited.
+            &lt;/li&gt;
+            &lt;li&gt;
+              Being around undergraduates teaches you a lot about the youth (I
+              know I am pretty young). I learned what a "chud" is this quarter.
+              Not sure if that's useful information, but it's fun!
+            &lt;/li&gt;
+            &lt;li&gt;
+              This job is so extremely stimulating. You can work on research,
+              work on your course, talk to students, think about your department
+              as a whole, apply for funding, etc. If one area is not going
+              great, it's not a big deal. Nothing feels very existential.
+              Everything is super fun.
+            &lt;/li&gt;
+            &lt;li&gt;
+              You can basically do whatever you want, whenever you want. Out of
+              all of my friends, my schedule is the most flexible for ski trips,
+              vacations, basketball games, etc. Outside of your teaching times,
+              your schedule is totally in your hands!
+            &lt;/li&gt;
+          &lt;/ol&gt;
+
+          &lt;h2 id="acknowledgements"&gt;Acknowledgements&lt;/h2&gt;
+
+          &lt;p&gt;
+            Thanks to everyone who helped me adjust to this job, within and
+            outside of UCSD. Within UCSD, I want to especially thank Katie
+            Avila, Meagan Aylesbury, Angie Guerrero, Taylor Berg-Kirkpatrick,
+            Deepak Kumar, Mia Minnes, Jennie Morrow, Steve Swanson, Geoff
+            Voelker, and so many others who helped me with things big and small
+            and made me feel welcome.
+          &lt;/p&gt;</content></entry><entry><title>The Hidden Infinity in Preference Learning</title><id>https://sadhikamalladi.github.io/blog/2024/07/09/dpo-infinity/</id><link href="https://sadhikamalladi.github.io/blog/2024/07/09/dpo-infinity/" rel="alternate" type="text/html" /><published>2024-07-09T00:00:00-07:00</published><updated>2024-07-09T00:00:00-07:00</updated><author><name>Sadhika Malladi</name></author><summary>An illustration of how length normalization aids learning from model-annotated data</summary><content type="html">
         &lt;p&gt;
           &lt;strong&gt;TL;DR&lt;/strong&gt;: I demonstrate from first principles how
           offline preference learning algorithms (e.g.,

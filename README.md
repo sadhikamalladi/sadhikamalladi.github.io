@@ -19,18 +19,19 @@ You can also open `index.html` directly in Safari or another browser. Pages load
 - `/lab/`: compatibility redirect to the homepage.
 - `/lab/research/`: research themes and selected publications.
 - `/lab/about/`: group introduction, founder profile, and recruitment links.
-- `/blog/`: research essays and interactive articles, with a link to Under the Assumptions on Substack.
-- `/blog/batch-size/`: compatibility redirect to <https://batch-size-scaling.com/>. The Writing page links directly to the external article.
+- `/blog/`: research writing, with a link to Under the Assumptions on Substack.
+- `/personal/`: personal writing, including reflections on faculty life.
+- `/blog/batch-size/`: compatibility redirect to <https://batch-size-scaling.com/>. The Research writing page links directly to the external article.
 - `/`: the homepage, with Sadhika's bio and links to the other pages.
 - Existing publication, recruitment, teaching, and dated post URLs remain available.
 
 `css/site.css` holds the shared visual design, and `css/research.css` holds the research page's compact layout. Pages link directly to these files; no build or synchronization step is required. Every Malladi Lab header links back to the main homepage.
 
-The three primary navigation links are Research, Writing, and About. Headers and footers are ordinary HTML so they work without JavaScript. The writing archive contains research posts and works without JavaScript. Existing mathematical articles use locally bundled KaTeX, and retain their original pre-rendered equations and figures. The site checker verifies both direct-file links and hosted links, including hosting beneath a subfolder.
+The four primary navigation links are Research, Research writing, Personal writing, and About. Headers and footers are ordinary HTML so they work without JavaScript. Research writing and Personal writing have separate archives. Personal essays use `css/writing.css` for a centered reading column capped at 680px. Existing mathematical articles use locally bundled KaTeX, and retain their original pre-rendered equations and figures. The site checker verifies both direct-file links and hosted links, including hosting beneath a subfolder.
 
 ## Adding a post
 
-Write an HTML page in `blog/<year>/<month>/<day>/<slug>/index.html`. Use an existing post as a page template, keep the shared navigation and stylesheet, and set its title, description, and canonical URL. Put its images and other assets in a dedicated folder. Add its link, date, authors, and summary to `blog/index.html`, and update `feed.xml` and `sitemap.xml`. Externally hosted articles can be linked directly from the Writing page without copying their files into this repository.
+Write an HTML page in `blog/<year>/<month>/<day>/<slug>/index.html`. Use an existing post as a page template, keep the shared navigation and stylesheet, and set its title, description, and canonical URL. Put its images and other assets in a dedicated folder. Add its link, date, authors, and summary to `blog/index.html` for research writing or `personal/index.html` for personal writing, and update `feed.xml` and `sitemap.xml`. Set the appropriate writing link as active in the post's navigation. Externally hosted articles can be linked directly from the relevant archive without copying their files into this repository.
 
 The batch-size article is hosted at <https://batch-size-scaling.com/> and is maintained in <https://github.com/dangxingyu/batch-size-blog>. The original cloned repository in `batch-size-blog/` is a local reference and is excluded from this repository. Vendor code is excluded from formatting.
 
